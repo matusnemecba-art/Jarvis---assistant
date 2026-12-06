@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Používateľ",
+    "text": "A kej počas si v Bratislave?"
+  },
+  {
+    "role": "Asistent",
+    "text": "Chyba modelu gemini-2.5-flash: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-"
+  },
+  {
+    "role": "Používateľ",
+    "text": "Ahoj, ako sa máš?"
+  },
+  {
+    "role": "Asistent",
+    "text": "Chyba modelu gemini-2.5-flash: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-"
+  },
+  {
+    "role": "Používateľ",
+    "text": "Ahoj, ako sa máš?"
+  },
+  {
+    "role": "Asistent",
+    "text": "Chyba modelu gemini-2.5-flash: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-"
+  }
+]
